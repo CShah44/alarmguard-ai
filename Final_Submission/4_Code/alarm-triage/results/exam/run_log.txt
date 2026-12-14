@@ -1,0 +1,58 @@
+225 alarms of the test split in 51 s
+priorities: {'P1': 151, 'P2': 23, 'P3': 51} | fail-safe: 0
+saved /mnt/newstorage/IIITB/7th semester/Jyotsna ma'am PE/codebase/alarm-triage/results/predictions/test/pipeline.csv
+      /mnt/newstorage/IIITB/7th semester/Jyotsna ma'am PE/codebase/alarm-triage/results/audit/test/pipeline.jsonl
+225 alarms of the test split in 27 s
+priorities: {'P1': 174, 'P3': 51} | fail-safe: 0
+saved /mnt/newstorage/IIITB/7th semester/Jyotsna ma'am PE/codebase/alarm-triage/results/predictions/test/rules.csv
+      /mnt/newstorage/IIITB/7th semester/Jyotsna ma'am PE/codebase/alarm-triage/results/audit/test/rules.jsonl
+results/audit/test/pipeline.jsonl: 225 alarms received, 225 decided, 0 fail-safe errors
+priorities: {'P1': 151, 'P2': 23, 'P3': 51} | safety: {'evaluate': 171, 'evaluate_flagged': 24, 'locked': 30}
+processing time per alarm: median 183 ms, 95th percentile 401 ms, max 761 ms
+all checks passed
+exit 0
+
+results/audit/test/rules.jsonl: 225 alarms received, 225 decided, 0 fail-safe errors
+priorities: {'P1': 174, 'P3': 51} | safety: {'evaluate': 171, 'evaluate_flagged': 24, 'locked': 30}
+processing time per alarm: median 114 ms, 95th percentile 147 ms, max 200 ms
+all checks passed
+exit 0
+
+pipeline on test (225 records)
+
+                           n  TP  TN  FP  FN  challenge_score  sensitivity  false_alarm_reduction  min_sensitivity meets_target
+Asystole                  36   5  18  12   1            0.575        0.833                  0.600            1.000        False
+Bradycardia               27  14  10   3   0            0.889        1.000                  0.769            0.900         True
+Tachycardia               42  39   0   3   0            0.929        1.000                  0.000            0.900         True
+Ventricular_Tachycardia  102  27  40  35   0            0.657        1.000                  0.533            0.950         True
+Ventricular_Flutter_Fib   18   2   5  11   0            0.389        1.000                  0.312            1.000         True
+OVERALL                  225  87  73  64   1            0.699        0.989                  0.533              NaN         None
+
+All per-type sensitivity targets met: False
+Saved to /mnt/newstorage/IIITB/7th semester/Jyotsna ma'am PE/codebase/alarm-triage/results/metrics/pipeline_test.csv
+
+rules on test (225 records)
+
+                           n  TP  TN  FP  FN  challenge_score  sensitivity  false_alarm_reduction  min_sensitivity meets_target
+Asystole                  36   5  18  12   1            0.575        0.833                  0.600            1.000        False
+Bradycardia               27  14   6   7   0            0.741        1.000                  0.462            0.900         True
+Tachycardia               42  39   0   3   0            0.929        1.000                  0.000            0.900         True
+Ventricular_Tachycardia  102  27  21  54   0            0.471        1.000                  0.280            0.950         True
+Ventricular_Flutter_Fib   18   2   5  11   0            0.389        1.000                  0.312            1.000         True
+OVERALL                  225  87  50  87   1            0.598        0.989                  0.365              NaN         None
+
+All per-type sensitivity targets met: False
+Saved to /mnt/newstorage/IIITB/7th semester/Jyotsna ma'am PE/codebase/alarm-triage/results/metrics/rules_test.csv
+
+baseline_all-p1 on test (225 records)
+
+                           n  TP  TN   FP  FN  challenge_score  sensitivity  false_alarm_reduction  min_sensitivity meets_target
+Asystole                  36   6   0   30   0            0.167        1.000                  0.000            1.000         True
+Bradycardia               27  14   0   13   0            0.519        1.000                  0.000            0.900         True
+Tachycardia               42  39   0    3   0            0.929        1.000                  0.000            0.900         True
+Ventricular_Tachycardia  102  27   0   75   0            0.265        1.000                  0.000            0.950         True
+Ventricular_Flutter_Fib   18   2   0   16   0            0.111        1.000                  0.000            1.000         True
+OVERALL                  225  88   0  137   0            0.391        1.000                  0.000              NaN         None
+
+All per-type sensitivity targets met: True
+Saved to /mnt/newstorage/IIITB/7th semester/Jyotsna ma'am PE/codebase/alarm-triage/results/metrics/baseline_all-p1_test.csv

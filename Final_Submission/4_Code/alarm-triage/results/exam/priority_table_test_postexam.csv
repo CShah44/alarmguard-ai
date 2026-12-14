@@ -1,0 +1,12 @@
+alarm_type,real,P1,P2,P3,All
+Asystole,false,12,18,0,30
+Asystole,real,5,1,0,6
+Bradycardia,false,3,4,6,13
+Bradycardia,real,14,0,0,14
+Tachycardia,false,3,0,0,3
+Tachycardia,real,39,0,0,39
+Ventricular_Flutter_Fib,false,11,5,0,16
+Ventricular_Flutter_Fib,real,2,0,0,2
+Ventricular_Tachycardia,false,35,20,20,75
+Ventricular_Tachycardia,real,27,0,0,27
+All,,151,48,26,225

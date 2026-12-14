@@ -1,0 +1,7 @@
+split,run,score,sensitivity,false_alarm_reduction,TP,TN,FP,FN
+train,baseline_all-p1,0.392,1.0,0.0,206,0,319,0
+train,rules,0.661,1.0,0.442,206,141,178,0
+train,pipeline,0.756,1.0,0.599,206,191,128,0
+test,baseline_all-p1,0.391,1.0,0.0,88,0,137,0
+test,rules,0.598,0.989,0.365,87,50,87,1
+test,pipeline,0.699,0.989,0.533,87,73,64,1

@@ -1,0 +1,11 @@
+{
+  "model": "trees",
+  "mode": "veto only",
+  "weights": {
+    "Asystole": 0.88,
+    "Bradycardia": 0.5,
+    "Tachycardia": 1.0,
+    "Ventricular_Tachycardia": 0.5,
+    "Ventricular_Flutter_Fib": 0.88
+  }
+}

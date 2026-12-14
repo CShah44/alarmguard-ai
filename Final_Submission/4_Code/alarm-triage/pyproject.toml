@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alarm-triage"
+version = "0.1.0"
+description = "Layer 3 ICU alarm triage engine: re-ranks and explains alarms, never silences them."
+requires-python = ">=3.11"
+dependencies = [
+    "wfdb",
+    "numpy",
+    "scipy",
+    "pandas",
+    "matplotlib",
+    "neurokit2",
+    "scikit-learn",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: runs over the full 750-record dataset (deselect with -m 'not slow')",
+]
+filterwarnings = [
+    # joblib (model file loading) on NumPy 2.5: a library-internal deprecation, not our code
+    "ignore:Setting the shape on a NumPy array:DeprecationWarning",
+]

@@ -1,0 +1,7 @@
+,n,TP,TN,FP,FN,challenge_score,sensitivity,false_alarm_reduction,min_sensitivity,meets_target
+Asystole,36,6,0,30,0,0.16666666666666666,1.0,0.0,1.0,True
+Bradycardia,27,14,0,13,0,0.5185185185185185,1.0,0.0,0.9,True
+Tachycardia,42,39,0,3,0,0.9285714285714286,1.0,0.0,0.9,True
+Ventricular_Tachycardia,102,27,0,75,0,0.2647058823529412,1.0,0.0,0.95,True
+Ventricular_Flutter_Fib,18,2,0,16,0,0.1111111111111111,1.0,0.0,1.0,True
+OVERALL,225,88,0,137,0,0.39111111111111113,1.0,0.0,,

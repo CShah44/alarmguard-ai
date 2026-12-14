@@ -1,0 +1,226 @@
+name,alarm_type,priority,confidence,safety_status,fail_safe,ml_may_demote,reason
+a104s,Asystole,P3,0.02,evaluate_flagged,False,True,Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on PLETH at 129 bpm
+a105l,Asystole,P1,,locked,False,True,"Asystole is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; no ECG lead shows clean, steady beats up to the alarm"
+a142s,Asystole,P1,,locked,False,True,"Asystole is a protected alarm type and stays at top priority: no regular pulse: pulse has a long gap; no ECG lead shows clean, steady beats up to the alarm"
+a167l,Asystole,P1,,locked,False,True,"Asystole is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; no ECG lead shows clean, steady beats up to the alarm"
+a219l,Asystole,P1,,locked,False,True,"Asystole is a protected alarm type and stays at top priority: no regular pulse: no usable pulse channel; no ECG lead shows clean, steady beats up to the alarm"
+a267l,Asystole,P3,0.02,evaluate_flagged,False,True,Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on PLETH at 62 bpm
+a272s,Asystole,P3,0.02,evaluate_flagged,False,True,Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on ABP at 95 bpm
+a278s,Asystole,P1,,locked,False,True,"Asystole is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; no ECG lead shows clean, steady beats up to the alarm"
+a302s,Asystole,P3,0.02,evaluate_flagged,False,True,Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on PLETH at 108 bpm
+a311l,Asystole,P3,0.02,evaluate_flagged,False,True,Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on PLETH at 109 bpm
+a372s,Asystole,P1,,locked,False,True,"Asystole is a protected alarm type and stays at top priority: no regular pulse: no usable pulse channel; no ECG lead shows clean, steady beats up to the alarm"
+a378s,Asystole,P1,,locked,False,True,"Asystole is a protected alarm type and stays at top priority: no regular pulse: no usable pulse channel; no ECG lead shows clean, steady beats up to the alarm"
+a397l,Asystole,P3,0.02,evaluate_flagged,False,True,Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on PLETH at 93 bpm
+a457l,Asystole,P3,0.02,evaluate_flagged,False,True,Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on PLETH at 69 bpm
+a465l,Asystole,P3,0.02,evaluate_flagged,False,True,Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on ABP at 125 bpm
+a490s,Asystole,P1,,locked,False,True,"Asystole is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; no ECG lead shows clean, steady beats up to the alarm"
+a539l,Asystole,P1,,locked,False,True,"Asystole is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; pulse has a long gap; pulse rate is implausible; no ECG lead shows clean, steady beats up to the alarm"
+a550s,Asystole,P3,0.02,evaluate_flagged,False,True,Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on PLETH at 92 bpm
+a555l,Asystole,P3,0.02,evaluate_flagged,False,True,Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on PLETH at 59 bpm
+a556s,Asystole,P3,0.02,evaluate_flagged,False,True,Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on ABP at 59 bpm
+a584s,Asystole,P3,0.02,evaluate_flagged,False,True,Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on ABP at 60 bpm
+a645l,Asystole,P3,0.02,evaluate_flagged,False,True,Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on PLETH at 92 bpm
+a653l,Asystole,P1,,locked,False,True,"Asystole is a protected alarm type and stays at top priority: no regular pulse: pulse has a long gap; no ECG lead shows clean, steady beats up to the alarm"
+a661l,Asystole,P1,,locked,False,True,"Asystole is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; pulse has a long gap; no ECG lead shows clean, steady beats up to the alarm"
+a667l,Asystole,P1,,locked,False,True,"Asystole is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; pulse has a long gap; no ECG lead shows clean, steady beats up to the alarm"
+a670s,Asystole,P3,0.02,evaluate_flagged,False,True,Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - lead II shows steady beats at 70 bpm up to the alarm (longest gap 0.9 s)
+a694s,Asystole,P1,,locked,False,True,"Asystole is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; no ECG lead shows clean, steady beats up to the alarm"
+a712s,Asystole,P1,,locked,False,True,"Asystole is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; pulse has a long gap; no ECG lead shows clean, steady beats up to the alarm"
+a723l,Asystole,P3,0.02,evaluate_flagged,False,True,Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on ABP at 87 bpm
+a740s,Asystole,P3,0.02,evaluate_flagged,False,True,Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on PLETH at 48 bpm
+a746s,Asystole,P3,0.02,evaluate_flagged,False,True,Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - lead II shows steady beats at 99 bpm up to the alarm (longest gap 0.7 s)
+a785l,Asystole,P1,,locked,False,True,"Asystole is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; pulse has a long gap; no ECG lead shows clean, steady beats up to the alarm"
+a796s,Asystole,P1,,locked,False,True,"Asystole is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; pulse has a long gap; no ECG lead shows clean, steady beats up to the alarm"
+a798s,Asystole,P3,0.02,evaluate_flagged,False,True,Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on PLETH at 70 bpm
+a807l,Asystole,P1,,locked,False,True,"Asystole is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; pulse has a long gap; no ECG lead shows clean, steady beats up to the alarm"
+a825l,Asystole,P3,0.02,evaluate_flagged,False,True,Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on PLETH at 102 bpm
+b124s,Bradycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse has a long gap; pulse rate is implausible; pulse 35 bpm (needs at least 60)
+b126s,Bradycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; pulse 40 bpm (needs at least 60); our ECG also reads a slow heart (33 bpm)
+b184s,Bradycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on PLETH at 62 bpm; pulse at least 60 bpm; ECG reads 64 bpm (not below 50)
+b216s,Bradycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on PLETH at 78 bpm; pulse at least 60 bpm; ECG reads 77 bpm (not below 50)
+b220s,Bradycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; pulse 44 bpm (needs at least 60)
+b268s,Bradycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; pulse rate is implausible; pulse 39 bpm (needs at least 60); our ECG also reads a slow heart (39 bpm)
+b285l,Bradycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on ABP at 73 bpm; pulse at least 60 bpm; ECG reads 76 bpm (not below 50)
+b299l,Bradycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; pulse rate is implausible; pulse 30 bpm (needs at least 60)
+b341l,Bradycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; pulse 51 bpm (needs at least 60)
+b485l,Bradycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular
+b487l,Bradycardia,P1,1.0,evaluate,False,True,Not enough evidence to judge: no regular pulse: no usable pulse channel; no pulse rate; our ECG also reads a slow heart (46 bpm)
+b497l,Bradycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; pulse rate is implausible; pulse 39 bpm (needs at least 60)
+b538s,Bradycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse has a long gap; pulse 49 bpm (needs at least 60); our ECG also reads a slow heart (30 bpm)
+b553l,Bradycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular
+b561l,Bradycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse has a long gap; pulse rate is implausible; pulse 32 bpm (needs at least 60); our ECG also reads a slow heart (39 bpm)
+b562s,Bradycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse has a long gap; pulse rate is implausible; pulse 32 bpm (needs at least 60)
+b588s,Bradycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap
+b664s,Bradycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse has a long gap; pulse 41 bpm (needs at least 60); our ECG also reads a slow heart (45 bpm)
+b685l,Bradycardia,P1,1.0,evaluate,False,True,Kept at top priority: pulse 54 bpm (needs at least 60)
+b695l,Bradycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on ABP at 96 bpm; pulse at least 60 bpm; ECG reads 69 bpm (not below 50)
+b703l,Bradycardia,P1,1.0,evaluate,False,True,Not enough evidence to judge: no regular pulse: no usable pulse channel; no pulse rate
+b824s,Bradycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; pulse 54 bpm (needs at least 60)
+b835l,Bradycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on ABP at 114 bpm; pulse at least 60 bpm; ECG reads 82 bpm (not below 50)
+b838s,Bradycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; pulse rate is implausible; pulse 36 bpm (needs at least 60); our ECG also reads a slow heart (36 bpm)
+b839l,Bradycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse has a long gap; pulse rate is implausible; pulse 38 bpm (needs at least 60)
+b840s,Bradycardia,P1,1.0,evaluate,False,True,Not enough evidence to judge: no regular pulse: no usable pulse channel; no pulse rate; our ECG also reads a slow heart (40 bpm)
+b841l,Bradycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on ABP at 60 bpm; pulse at least 60 bpm; ECG reads 88 bpm (not below 50)
+f121l,Ventricular_Flutter_Fib,P1,,locked,False,True,"Ventricular Flutter Fib is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; no ECG lead shows clean, regular beats; ECG lead V shows a V-Fib-like wave (0.86)"
+f129l,Ventricular_Flutter_Fib,P3,0.02,evaluate_flagged,False,True,"Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - no ECG lead shows a V-Fib-like wave (2 leads, highest 0.00)"
+f190s,Ventricular_Flutter_Fib,P1,,locked,False,True,"Ventricular Flutter Fib is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; pulse rate is implausible; pulse rhythm matches the breathing channel (interference); no ECG lead shows clean, regular beats; ECG lead V shows a V-Fib-like wave (0.87)"
+f321l,Ventricular_Flutter_Fib,P1,,locked,False,True,Ventricular Flutter Fib is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; ECG lead III shows a V-Fib-like wave (0.64)
+f408s,Ventricular_Flutter_Fib,P3,0.02,evaluate_flagged,False,True,"Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - no ECG lead shows a V-Fib-like wave (2 leads, highest 0.00)"
+f414s,Ventricular_Flutter_Fib,P1,,locked,False,True,"Ventricular Flutter Fib is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; pulse has a long gap; no ECG lead shows clean, regular beats; ECG lead II shows a V-Fib-like wave (0.88)"
+f415l,Ventricular_Flutter_Fib,P1,,locked,False,True,"Ventricular Flutter Fib is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; no ECG lead shows clean, regular beats; ECG lead II shows a V-Fib-like wave (0.80)"
+f441l,Ventricular_Flutter_Fib,P1,,locked,False,True,"Ventricular Flutter Fib is a protected alarm type and stays at top priority: no ECG lead shows clean, regular beats; ECG lead MCL shows a V-Fib-like wave (0.38)"
+f474s,Ventricular_Flutter_Fib,P1,,locked,False,True,"Ventricular Flutter Fib is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; no ECG lead shows clean, regular beats; ECG lead V shows a V-Fib-like wave (0.29)"
+f529l,Ventricular_Flutter_Fib,P1,,locked,False,True,"Ventricular Flutter Fib is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; no ECG lead shows clean, regular beats; ECG lead II shows a V-Fib-like wave (0.33)"
+f530s,Ventricular_Flutter_Fib,P1,,locked,False,True,"Ventricular Flutter Fib is a protected alarm type and stays at top priority: no regular pulse: no usable pulse channel; no ECG lead shows clean, regular beats; only 1 usable ECG lead(s); the V-Fib-wave check needs 2"
+f545l,Ventricular_Flutter_Fib,P1,,locked,False,True,"Ventricular Flutter Fib is a protected alarm type and stays at top priority: no regular pulse: pulse has a long gap; pulse rate is implausible; no ECG lead shows clean, regular beats; ECG lead II shows a V-Fib-like wave (0.38)"
+f563l,Ventricular_Flutter_Fib,P1,,locked,False,True,"Ventricular Flutter Fib is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; pulse has a long gap; no ECG lead shows clean, regular beats; ECG lead V shows a V-Fib-like wave (0.88)"
+f572s,Ventricular_Flutter_Fib,P3,0.02,evaluate_flagged,False,True,"Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on ABP at 59 bpm; clean, regular beats on lead V (longest pause 1.2 s)"
+f610s,Ventricular_Flutter_Fib,P3,0.02,evaluate_flagged,False,True,"Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on PLETH at 85 bpm; clean, regular beats on lead V (longest pause 1.4 s)"
+f618s,Ventricular_Flutter_Fib,P3,0.02,evaluate_flagged,False,True,"Moved to P3 (routine - review when free): likely false alarm (protected type: passed every artifact check) - regular pulse on PLETH at 99 bpm; clean, regular beats on lead V (longest pause 1.2 s)"
+f637l,Ventricular_Flutter_Fib,P1,,locked,False,True,Ventricular Flutter Fib is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; ECG lead V shows a V-Fib-like wave (0.32)
+f691l,Ventricular_Flutter_Fib,P1,,locked,False,True,Ventricular Flutter Fib is a protected alarm type and stays at top priority: no regular pulse: pulse is irregular; ECG lead II shows a V-Fib-like wave (0.30)
+t106s,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t108s,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t116s,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t151l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t175l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t193l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t195l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t214s,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t264s,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t277l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t300s,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t305l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t320s,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t394s,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t413l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t417l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t447l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t458s,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t467l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t468s,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t469l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t477l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t504s,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t506s,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t546s,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t565l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t589l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t614s,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t622s,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t665l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t677l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t680s,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t683l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t688s,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t719l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t739l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t745l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t747l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t762s,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t771l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t777l,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+t786s,Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: Tachycardia alarms are never demoted automatically
+v100s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse 106 bpm (needs below 90); an ECG lead runs at 114 bpm (5 s); ECG lead II shows a VT-like wave (0.32)
+v115l,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on PLETH at 58 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 81); pulse kept its strength (117% of before)
+v128s,Ventricular_Tachycardia,P1,1.0,evaluate,False,False,Kept at top priority: no regular pulse: pulse is irregular; pulse on PLETH fell to 44% of its earlier strength (supports real VT); ECG lead II shows a VT-like wave (0.41); pulse on PLETH fell to 44% of its earlier strength (supports real VT)
+v131l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; an ECG lead runs at 163 bpm (5 s); ECG lead II shows a VT-like wave (0.79)
+v133l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; an ECG lead runs at 101 bpm (5 s); ECG lead MCL shows a VT-like wave (0.51)
+v140s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: pulse 140 bpm (needs below 90); an ECG lead runs at 142 bpm (5 s); ECG lead V shows a VT-like wave (0.56)
+v147l,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on PLETH at 58 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 64); pulse kept its strength (100% of before)
+v154s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: pulse 115 bpm (needs below 90); an ECG lead runs at 116 bpm (5 s); ECG lead V shows a VT-like wave (0.42)
+v162s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; an ECG lead runs at 152 bpm (5 s); ECG lead V shows a VT-like wave (0.62)
+v164s,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on PLETH at 78 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 77); pulse kept its strength (100% of before)
+v179l,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on ABP at 86 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 87); pulse kept its strength (106% of before)
+v188s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; ECG lead II shows a VT-like wave (0.89)
+v198s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse 107 bpm (needs below 90); ECG lead II shows a VT-like wave (0.53)
+v200s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: pulse 113 bpm (needs below 90); an ECG lead runs at 103 bpm (8 s); ECG lead V shows a VT-like wave (0.42)
+v206s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: an ECG lead runs at 93 bpm (5 s); ECG lead II shows a VT-like wave (0.73)
+v207l,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on PLETH at 83 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 83); pulse kept its strength (94% of before)
+v230s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: pulse 117 bpm (needs below 90); ECG lead V shows a VT-like wave (0.39)
+v232s,Ventricular_Tachycardia,P1,1.0,evaluate,False,False,Kept at top priority: no regular pulse: pulse is irregular; an ECG lead runs at 100 bpm (5 s); pulse on PLETH fell to 60% of its earlier strength (supports real VT); pulse on PLETH fell to 60% of its earlier strength (supports real VT)
+v243l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; an ECG lead runs at 90 bpm (8 s); ECG lead II shows a VT-like wave (0.34)
+v246s,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on PLETH at 54 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 54); pulse kept its strength (89% of before)
+v250s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse 97 bpm (needs below 90); an ECG lead runs at 99 bpm (5 s); ECG lead II shows a VT-like wave (0.45)
+v253l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse 113 bpm (needs below 90); an ECG lead runs at 113 bpm (5 s); ECG lead II shows a VT-like wave (0.81)
+v254s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse 108 bpm (needs below 90); an ECG lead runs at 109 bpm (5 s); ECG lead II shows a VT-like wave (0.69)
+v255l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse 115 bpm (needs below 90); an ECG lead runs at 115 bpm (5 s); ECG lead V shows a VT-like wave (0.66)
+v259l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse has a long gap; pulse 111 bpm (needs below 90); an ECG lead runs at 129 bpm (5 s); ECG lead II shows a VT-like wave (0.63)
+v262s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; an ECG lead runs at 132 bpm (5 s); ECG lead V shows a VT-like wave (0.43)
+v289l,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on ABP at 78 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 79); pulse kept its strength (115% of before)
+v298s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: pulse 96 bpm (needs below 90); an ECG lead runs at 106 bpm (5 s); ECG lead V shows a VT-like wave (0.26)
+v324s,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on PLETH at 56 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 57); pulse kept its strength (90% of before)
+v325l,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on PLETH at 60 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 61); pulse kept its strength (97% of before)
+v336s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: pulse 127 bpm (needs below 90); an ECG lead runs at 127 bpm (5 s); ECG lead V shows a VT-like wave (0.40)
+v337l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse 130 bpm (needs below 90); an ECG lead runs at 136 bpm (5 s); ECG lead II shows a VT-like wave (0.41)
+v347l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse 112 bpm (needs below 90); an ECG lead runs at 99 bpm (5 s); ECG lead V shows a VT-like wave (0.40)
+v348s,Ventricular_Tachycardia,P1,1.0,evaluate,False,False,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; an ECG lead runs at 113 bpm (5 s); pulse on PLETH fell to 58% of its earlier strength (supports real VT); ECG lead II shows a VT-like wave (0.54); pulse on PLETH fell to 58% of its earlier strength (supports real VT)
+v353l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: an ECG lead runs at 92 bpm (5 s); ECG lead V shows a VT-like wave (0.38)
+v354s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: pulse 130 bpm (needs below 90); an ECG lead runs at 132 bpm (5 s); ECG lead V shows a VT-like wave (0.37)
+v359l,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on ABP at 68 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 69); pulse kept its strength (99% of before)
+v364s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: pulse 140 bpm (needs below 90); an ECG lead runs at 140 bpm (5 s); ECG lead V shows a VT-like wave (0.70)
+v365l,Ventricular_Tachycardia,P1,1.0,evaluate,False,False,Kept at top priority: pulse on ABP fell to 48% of its earlier strength (supports real VT); ECG lead V shows a VT-like wave (0.41); pulse on ABP fell to 48% of its earlier strength (supports real VT)
+v366s,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on PLETH at 77 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 77); pulse kept its strength (100% of before)
+v374s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: an ECG lead runs at 90 bpm (5 s); ECG lead II shows a VT-like wave (0.31)
+v381l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: pulse 121 bpm (needs below 90); an ECG lead runs at 123 bpm (5 s); ECG lead V shows a VT-like wave (0.43)
+v399l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse 146 bpm (needs below 90); an ECG lead runs at 149 bpm (5 s); ECG lead V shows a VT-like wave (0.42)
+v401l,Ventricular_Tachycardia,P1,1.0,evaluate,False,False,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; an ECG lead runs at 104 bpm (5 s); pulse on PLETH fell to 58% of its earlier strength (supports real VT); ECG lead V shows a VT-like wave (0.29); pulse on PLETH fell to 58% of its earlier strength (supports real VT)
+v402s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; an ECG lead runs at 128 bpm (5 s); ECG lead V shows a VT-like wave (0.37)
+v403l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; ECG lead II shows a VT-like wave (0.34)
+v404s,Ventricular_Tachycardia,P1,1.0,evaluate,False,False,Kept at top priority: no regular pulse: pulse is irregular; an ECG lead runs at 138 bpm (5 s); pulse on PLETH fell to 68% of its earlier strength (supports real VT); ECG lead V shows a VT-like wave (0.60); pulse on PLETH fell to 68% of its earlier strength (supports real VT)
+v419l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; ECG lead II shows a VT-like wave (0.42)
+v423l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; an ECG lead runs at 91 bpm (5 s); ECG lead II shows a VT-like wave (0.36)
+v427l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; an ECG lead runs at 91 bpm (5 s); ECG lead II shows a VT-like wave (0.21)
+v432s,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on PLETH at 83 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 83); pulse kept its strength (100% of before)
+v433l,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,"Moved to P3 (routine - review when free): likely false alarm - no ECG lead shows a VT-like wave (2 leads, highest 0.00); pulse kept its strength (129% of before)"
+v438s,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on PLETH at 79 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 79); pulse kept its strength (98% of before)
+v448s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Not enough evidence to judge: no regular pulse: no usable pulse channel; no pulse rate; ECG lead II shows a VT-like wave (0.58)
+v466s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse 127 bpm (needs below 90); an ECG lead runs at 129 bpm (5 s); ECG lead V shows a VT-like wave (0.49)
+v473l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse 113 bpm (needs below 90); an ECG lead runs at 121 bpm (5 s); ECG lead V shows a VT-like wave (0.54)
+v480s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse 97 bpm (needs below 90); ECG lead II shows a VT-like wave (0.43)
+v481l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: pulse 98 bpm (needs below 90); an ECG lead runs at 98 bpm (5 s); ECG lead V shows a VT-like wave (0.42)
+v483l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse 93 bpm (needs below 90); too few beats on lead II to know its rate (5 s); ECG lead II shows a VT-like wave (0.44)
+v505l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; ECG lead V shows a VT-like wave (0.37)
+v518s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: an ECG lead runs at 95 bpm (5 s); ECG lead V shows a VT-like wave (0.49)
+v523l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: an ECG lead runs at 91 bpm (5 s); ECG lead II shows a VT-like wave (0.59)
+v551l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse rate is implausible; pulse 161 bpm (needs below 90); an ECG lead runs at 161 bpm (5 s); ECG lead V shows a VT-like wave (0.51)
+v559l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse 107 bpm (needs below 90); an ECG lead runs at 112 bpm (5 s); ECG lead II shows a VT-like wave (0.45)
+v579l,Ventricular_Tachycardia,P1,1.0,evaluate,False,False,Kept at top priority: no regular pulse: pulse is irregular; pulse 126 bpm (needs below 90); an ECG lead runs at 119 bpm (5 s); pulse on ABP fell to 57% of its earlier strength (supports real VT); ECG lead V shows a VT-like wave (0.78); pulse on ABP fell to 57% of its earlier strength (supports real VT)
+v581l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: pulse 139 bpm (needs below 90); an ECG lead runs at 139 bpm (5 s); ECG lead II shows a VT-like wave (0.54)
+v590s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; an ECG lead runs at 103 bpm (5 s); ECG lead II shows a VT-like wave (0.53)
+v611l,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on ABP at 69 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 83); pulse kept its strength (116% of before)
+v615l,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on ABP at 82 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 81); pulse kept its strength (105% of before)
+v623l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: pulse 92 bpm (needs below 90); no usable ECG lead; only 0 usable ECG lead(s); the VT-wave check needs 2
+v629l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; ECG lead III shows a VT-like wave (0.51)
+v630s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; an ECG lead runs at 132 bpm (5 s); ECG lead II shows a VT-like wave (0.65)
+v633l,Ventricular_Tachycardia,P1,1.0,evaluate,False,False,Kept at top priority: no regular pulse: pulse is irregular; pulse 122 bpm (needs below 90); an ECG lead runs at 124 bpm (5 s); pulse on PLETH fell to 68% of its earlier strength (supports real VT); ECG lead V shows a VT-like wave (0.45); pulse on PLETH fell to 68% of its earlier strength (supports real VT)
+v634s,Ventricular_Tachycardia,P1,1.0,evaluate,False,False,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; pulse on PLETH fell to 24% of its earlier strength (supports real VT); ECG lead II shows a VT-like wave (0.30); pulse on PLETH fell to 24% of its earlier strength (supports real VT)
+v638s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; an ECG lead runs at 138 bpm (5 s); ECG lead V shows a VT-like wave (0.50)
+v641l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: pulse 120 bpm (needs below 90); an ECG lead runs at 121 bpm (5 s); ECG lead V shows a VT-like wave (0.42)
+v643l,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on PLETH at 75 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 90); pulse kept its strength (83% of before)
+v644s,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on PLETH at 70 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 71); pulse kept its strength (98% of before)
+v647l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; an ECG lead runs at 153 bpm (5 s); ECG lead II shows a VT-like wave (0.67)
+v652s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; an ECG lead runs at 92 bpm (5 s); ECG lead aVR shows a VT-like wave (0.48)
+v666s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: an ECG lead runs at 95 bpm (5 s); ECG lead V shows a VT-like wave (0.34)
+v674s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: pulse 98 bpm (needs below 90); an ECG lead runs at 98 bpm (5 s); ECG lead MCL shows a VT-like wave (0.54)
+v696s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; an ECG lead runs at 128 bpm (5 s); ECG lead II shows a VT-like wave (0.74)
+v714s,Ventricular_Tachycardia,P1,1.0,evaluate,False,False,Kept at top priority: no regular pulse: pulse is irregular; an ECG lead runs at 160 bpm (5 s); pulse on PLETH fell to 66% of its earlier strength (supports real VT); ECG lead II shows a VT-like wave (0.76); pulse on PLETH fell to 66% of its earlier strength (supports real VT)
+v718s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; an ECG lead runs at 155 bpm (5 s); ECG lead II shows a VT-like wave (0.68)
+v725l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; an ECG lead runs at 92 bpm (5 s); ECG lead II shows a VT-like wave (0.44)
+v727l,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on ABP at 70 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 78); pulse kept its strength (94% of before)
+v729l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; an ECG lead runs at 128 bpm (5 s); ECG lead II shows a VT-like wave (0.41)
+v743l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: pulse 91 bpm (needs below 90); ECG lead II shows a VT-like wave (0.51)
+v749l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; ECG lead II shows a VT-like wave (0.43)
+v756s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; ECG lead II shows a VT-like wave (0.33)
+v767l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; an ECG lead runs at 100 bpm (5 s); ECG lead V shows a VT-like wave (0.41)
+v773l,Ventricular_Tachycardia,P1,1.0,evaluate,False,False,Kept at top priority: no regular pulse: pulse is irregular; pulse 93 bpm (needs below 90); an ECG lead runs at 114 bpm (5 s); pulse on PLETH fell to 66% of its earlier strength (supports real VT); ECG lead V shows a VT-like wave (0.72); pulse on PLETH fell to 66% of its earlier strength (supports real VT)
+v783l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; an ECG lead runs at 122 bpm (5 s); ECG lead V shows a VT-like wave (0.63)
+v788s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; ECG lead II shows a VT-like wave (0.74)
+v793l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; ECG lead V shows a VT-like wave (0.56)
+v805l,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse 101 bpm (needs below 90); too few beats on lead II to know its rate (5 s); ECG lead III shows a VT-like wave (0.46)
+v809l,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on PLETH at 67 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 67); pulse kept its strength (90% of before)
+v818s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse 108 bpm (needs below 90); an ECG lead runs at 131 bpm (5 s); ECG lead II shows a VT-like wave (0.72)
+v828s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; pulse has a long gap; pulse 102 bpm (needs below 90); too few beats on lead V to know its rate (5 s); ECG lead II shows a VT-like wave (0.85)
+v830s,Ventricular_Tachycardia,P1,1.0,evaluate,False,True,Kept at top priority: no regular pulse: pulse is irregular; ECG lead II shows a VT-like wave (0.58)
+v833l,Ventricular_Tachycardia,P3,0.02,evaluate,False,True,Moved to P3 (routine - review when free): likely false alarm - regular pulse on PLETH at 69 bpm; pulse below 90 bpm; every ECG lead below 90 bpm (fastest 69); pulse kept its strength (105% of before)

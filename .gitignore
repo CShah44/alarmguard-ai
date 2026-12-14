@@ -1,0 +1,13 @@
+# Python environments and caches (rebuild with the User Manual's install steps)
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# The dataset link: made on each machine by 4_Code/alarm-triage/scripts/setup_data.py
+Final_Submission/4_Code/alarm-triage/data
+
+# Old working files and local tool settings (not part of the submission)
+_archive/
+.claude/
